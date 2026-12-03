@@ -13,9 +13,9 @@ I am a second-year **Robotics and Artificial Intelligence** student at **Doğuş
 
 ---
 
-### Currently Working On
+### Completed Projects
 
-* **🦾 Vision-Guided 3-Axis Robotic Arm:** An autonomous Arduino Nano-based robotic arm system capable of real-time color detection via OpenCV to classify and sort objects.
+* **🦾 [Vision-Guided 3-Axis Robotic Arm](https://github.com/umutkoroglu5/3-axis-color-sorting-robot-arm):** Completed semi-autonomous prototype using Python, OpenCV and Arduino Nano for real-time color detection, target tracking and operator-triggered pick-and-place sorting.
 
 ---
 
